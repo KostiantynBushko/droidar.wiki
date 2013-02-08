@@ -16,4 +16,4 @@ The following three projects have to be added to your workspace to get the model
 
 ## *Update*
 The gdx project now has a new dependency:
-[http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fextensions%2Fgdx-jnigen gdx-jnigen]
+[gdx-jnigen](http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fextensions%2Fgdx-jnigen)
