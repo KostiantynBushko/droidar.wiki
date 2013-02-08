@@ -1,4 +1,4 @@
-This video tutorial will shortly explain how to load 3d models from external files using the [http://code.google.com/p/droidar/source/browse/#svn%2Ftrunk%2FModelLoaderAdapters model loader adapter extension]:
+This video tutorial will shortly explain how to load 3d models from external files using the [model loader adapter extension](https://github.com/bitstars/droidar/tree/master/ModelLoaderAdapters):
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Ufm-89CkGZk
 " target="_blank"><img src="http://img.youtube.com/vi/Ufm-89CkGZk/0.jpg" 
