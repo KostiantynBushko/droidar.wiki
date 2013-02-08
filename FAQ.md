@@ -14,7 +14,7 @@ Java and Marker Detection part is in partly in c/c++
 Works with Android 1.6 and all following
 
 ### Are there known problems with certain Android phones?
-We try to get it running on any phone out there with the right hardware, so tell us if it behaves strange on any of your phones or tablets. We tested it on very many common devices like:
+We try to get it running on any phone out there with the right hardware, so tell us if it behaves strange on any of your phones or tablets. We tested it on very many common devices, for example on the following ones:
 - Google Nexus one 
 - G1 (First Android phone ever released)
 - Samsung S3
