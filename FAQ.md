@@ -10,36 +10,36 @@ v2
 ### Which programming languages are used in DroidAR?
 Java and Marker Detection part is in partly in c/c++
 
-Which Android versions are compatible with DroidAR?
+### Which Android versions are compatible with DroidAR?
 Works with Android 1.6 and all following
 
-Are there known problems with certain Android phones?
+### Are there known problems with certain Android phones?
 We try to get it running on any phone out there with the right hardware, so tell us if it behaves strange on any of your phones or tablets. We tested it on very many common devices like:
 - Google Nexus one 
 - G1 (First Android phone ever released)
 - Samsung S3
 - Galaxy Tab
 
-What type of documentation is used?
+### What type of documentation is used?
 Take a look at the screencasts, the Java Doc in the code, the wiki pages and the example setups, to get started with the framework.
 
-Is there any sort of support?
+### Is there any sort of support?
 If you need help post an issue in the issue section: 
 https://github.com/bitstars/droidar/issues
 
-Is the framework "visual based"?
+### Is the framework "visual based"?
 Current vision based tracking methods: marker detection (and feature detection is in progress ;)
 
-Is the framwork "sensor based"?
+### Is the framwork "sensor based"?
 Yes, its mainly location based focused using the GPS sensor, magnetometer, accelerometer and the gyroscope.
 
-Which licence is used for DroidAR? Do I need a special licence for commercial projects?
+### Which licence is used for DroidAR? Do I need a special licence for commercial projects?
 Its all GNU GPL v3 (http://www.gnu.org/licenses/gpl.html ). For commercial products we can sell DroidAR under a different licence to you if you want to keep your source-code closed source.
 
-Do i need a special licence for research projects?
+### Do i need a special licence for research projects?
 If you research project ist open source you can use droidar with the default licence.
 
-What are the special Features of DroidAR?
+### What are the special Features of DroidAR?
 - Step detection to improve the location accuracy
 - Combination of location based and vision based AR possible
 - Development and testing on the desktop machine possible which allows very fast development cycles
