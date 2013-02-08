@@ -1,6 +1,4 @@
-#summary The concept behind the Setup class
-
-= Description =
+# Description 
 
 In this screen-cast I will explain all the details you should know about the Setup class to use it properly:
 
