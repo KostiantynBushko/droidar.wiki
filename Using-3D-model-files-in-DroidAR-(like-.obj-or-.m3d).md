@@ -6,14 +6,14 @@ alt="Link to the DroidAR video" width="240" height="180" border="10" /></a>
 
 The following three projects have to be added to your workspace to get the model loader extension running(also explained in the video):
 
-[http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fgdx gdx]
+- [gdx](http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fgdx)
 
-[http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fbackends%2Fgdx-backend-android android backend]
+- [android backend](http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fbackends%2Fgdx-backend-android)
 
-[http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fextensions%2Fmodel-loaders%2Fmodel-loaders model loader extension]
+- [model loader extension](http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fextensions%2Fmodel-loaders%2Fmodel-loaders)
 
-[http://droidar.blogspot.com/2011/10/loading-external-3d-objects.html (Related blogpost)]
+- [(Related blogpost)](http://droidar.blogspot.com/2011/10/loading-external-3d-objects.html)
 
-*Update*
+## *Update*
 The gdx project now has a new dependency:
 [http://code.google.com/p/libgdx/source/browse/#svn%2Ftrunk%2Fextensions%2Fgdx-jnigen gdx-jnigen]
