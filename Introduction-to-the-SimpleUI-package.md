@@ -1,4 +1,4 @@
-SimpleUI is a UI generator to create a fully functional Android UI in a few minutes. Here is a short tutorial video to get you started with the simpleUi package in DroidAR (which is a clone of the separate SimpleUI project located at code.google.com/p/simpleui/ ).
+SimpleUI is a UI generator to create a fully functional Android UI in a few minutes. Here is a short tutorial video to get you started with the simpleUi package in DroidAR (which is a clone of the separate SimpleUI project located at http://code.google.com/p/simpleui/ ).
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=tMLi3OVEUCY
 " target="_blank"><img src="http://img.youtube.com/vi/tMLi3OVEUCY/0.jpg" 
