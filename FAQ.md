@@ -1,5 +1,5 @@
 ### Who created DroidAR?
-The initial prototype was developed by Simon Heinen in 2010, since then it is developed by  http://bitstars.com/
+The initial prototype was developed by Simon Heinen in 2010, since then it is developed by the community and http://bitstars.com/
 
 ### Since when is the framework in development?
 2010
