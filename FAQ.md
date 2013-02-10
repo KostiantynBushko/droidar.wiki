@@ -19,6 +19,9 @@ We try to get it running on any phone out there with the right hardware, so tell
 - G1 (First Android phone ever released)
 - Samsung S3
 - Galaxy Tab
+- HTC Flyer
+- HTC Desire
+- More then 20 students tested the applications created with DroidAR on their phones and it worked on every phone
 
 ### What type of documentation is used?
 Take a look at the screencasts, the Java Doc in the code, the wiki pages and the example setups, to get started with the framework.
@@ -43,3 +46,8 @@ If you research project ist open source you can use droidar with the default lic
 - Step detection to improve the location accuracy
 - Combination of location based and vision based AR possible
 - Development and testing on the desktop machine possible which allows very fast development cycles
+
+### What is currently in development?
+- Currently we are working on a better integration with more professional rendering and game engine solutions. This will allow you to create state of the art AR games :)
+- Easy to integrate multiplayer support 
+- More advanced computer vision support for tracking and positioning
