@@ -1,5 +1,4 @@
-### Who created DroidAR?
-The initial prototype was developed by Simon Heinen in 2010, since then it is developed by the community and http://bitstars.com/
+### How to get started?
 
 ### Since when is the framework in development?
 2010
@@ -7,8 +6,11 @@ The initial prototype was developed by Simon Heinen in 2010, since then it is de
 ### What is the current version?
 v2
 
+### Who created DroidAR?
+The initial prototype was developed by Simon Heinen in 2010, since then it is developed by the community and http://bitstars.com/
+
 ### Which programming languages are used in DroidAR?
-Java and Marker Detection part is in partly in c/c++
+Java and the marker detection is partly written in C/C++
 
 ### Which Android versions are compatible with DroidAR?
 Works with Android 1.6 and all following
@@ -42,7 +44,7 @@ Its all GNU GPL v3 (http://www.gnu.org/licenses/gpl.html ). For commercial produ
 ### Do i need a special licence for research projects?
 If you research project ist open source you can use droidar with the default licence.
 
-### What are the special Features of DroidAR?
+### What are the special features of DroidAR?
 - Step detection to improve the location accuracy
 - Combination of location based and vision based AR possible
 - Development and testing on the desktop machine possible which allows very fast development cycles
