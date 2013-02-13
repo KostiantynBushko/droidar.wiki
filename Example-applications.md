@@ -1,4 +1,4 @@
-A list of application created with DroidAR
+A list of application created with DroidAR. If you created another AR application with DroidAR we can add it here as well.
 
 # Jump And Run Game
 
