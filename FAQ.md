@@ -1,7 +1,7 @@
 ### How to get started?
 These documents should be the first you read:
-* [Framework Concepts (All the important components you need to know about)](https://github.com/bitstars/droidar/wiki/Framework-Concepts-(All-the-important-components-you-need-to-know-about)
-* [Setups (The concept behind the Setup class)](https://github.com/bitstars/droidar/wiki/Setups-(The-concept-behind-the-Setup-class)
+* [Framework Concepts (All the important components you need to know about)](https://github.com/bitstars/droidar/wiki/Framework-Concepts-(All-the-important-components-you-need-to-know-about))
+* [Setups (The concept behind the Setup class)](https://github.com/bitstars/droidar/wiki/Setups-(The-concept-behind-the-Setup-class))
 * [Some tips how to create AR games with DroidAR](https://github.com/bitstars/droidar/wiki/Some-tips-how-to-create-AR-games-with-DroidAR)
 
 ### Since when is the framework in development?
