@@ -2,7 +2,8 @@
 These documents should be the first you read:
 * https://github.com/bitstars/droidar/wiki/Framework-Concepts-(All-the-important-components-you-need-to-know-about)
 * https://github.com/bitstars/droidar/wiki/Setups-(The-concept-behind-the-Setup-class)
-* [Some tips how to create AR games with DroidAR](https://github.com/bitstars/droidar/wiki/Some-tips-how-to-create-AR-games-with-DroidAR)
+* https://github.com/bitstars/droidar/wiki/Some-tips-how-to-create-AR-games-with-DroidAR
+* https://github.com/bitstars/droidar/wiki/Some-useful-tips-when-working-with-DroidAR-in-Eclipse
 
 ### Since when is the framework in development?
 2010
