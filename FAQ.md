@@ -33,6 +33,8 @@ We try to get it running on any phone out there with the right hardware, so tell
 ### What type of documentation is used?
 Take a look at the screencasts, the Java Doc in the code, the wiki pages and the example setups, to get started with the framework.
 
+Also fork DroidAR and add javadoc wherever you don't get the conepts instantly. Writing javadoc takes as much time as writing the code and the creator of the code often can't be sure where more java doc is needed and where the code is self explaining. So we need your feedback by adding javadoc wherever you can't figure instantly out what to do. And thats another reason why we switched to github to allow you to participate more in improving this project.
+
 ### Is there any sort of support?
 If you need help post an issue in the issue section: 
 https://github.com/bitstars/droidar/issues
